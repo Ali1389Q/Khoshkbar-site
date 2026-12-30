@@ -1,0 +1,98 @@
+[
+ {
+  "id": "pesteh",
+  "name": "پسته اکبری",
+  "category": "آجیل",
+  "featured": true,
+  "description": "پسته اکبری؛ توضیح محصول را اینجا بنویسید.",
+  "weights": [
+   "۲۵۰ گرم",
+   "۵۰۰ گرم",
+   "۱ کیلو"
+  ],
+  "images": [
+   "images/pesteh-1.jpg",
+   "images/pesteh-2.jpg"
+  ]
+ },
+ {
+  "id": "badam",
+  "name": "بادام درختی",
+  "category": "آجیل",
+  "featured": true,
+  "description": "بادام درختی؛ توضیح محصول را اینجا بنویسید.",
+  "weights": [
+   "۲۵۰ گرم",
+   "۵۰۰ گرم",
+   "۱ کیلو"
+  ],
+  "images": [
+   "images/badam-1.jpg",
+   "images/badam-2.jpg"
+  ]
+ },
+ {
+  "id": "gerdoo",
+  "name": "مغز گردو",
+  "category": "آجیل",
+  "featured": true,
+  "description": "مغز گردو؛ توضیح محصول را اینجا بنویسید.",
+  "weights": [
+   "۲۵۰ گرم",
+   "۵۰۰ گرم",
+   "۱ کیلو"
+  ],
+  "images": [
+   "images/gerdoo-1.jpg",
+   "images/gerdoo-2.jpg"
+  ]
+ },
+ {
+  "id": "anjir",
+  "name": "انجیر خشک",
+  "category": "میوه خشک",
+  "featured": false,
+  "description": "انجیر خشک؛ توضیح محصول را اینجا بنویسید.",
+  "weights": [
+   "۲۵۰ گرم",
+   "۵۰۰ گرم",
+   "۱ کیلو"
+  ],
+  "images": [
+   "images/anjir-1.jpg",
+   "images/anjir-2.jpg"
+  ]
+ },
+ {
+  "id": "keshmesh",
+  "name": "کشمش",
+  "category": "میوه خشک",
+  "featured": false,
+  "description": "کشمش؛ توضیح محصول را اینجا بنویسید.",
+  "weights": [
+   "۲۵۰ گرم",
+   "۵۰۰ گرم",
+   "۱ کیلو"
+  ],
+  "images": [
+   "images/keshmesh-1.jpg",
+   "images/keshmesh-2.jpg"
+  ]
+ },
+ {
+  "id": "miveh",
+  "name": "مخلوط میوه خشک",
+  "category": "میوه خشک",
+  "featured": true,
+  "description": "مخلوط میوه خشک؛ توضیح محصول را اینجا بنویسید.",
+  "weights": [
+   "۲۵۰ گرم",
+   "۵۰۰ گرم",
+   "۱ کیلو"
+  ],
+  "images": [
+   "images/miveh-1.jpg",
+   "images/miveh-2.jpg"
+  ]
+ }
+]
